@@ -66,7 +66,7 @@ Corrected the Nginx request-size configuration and tested synthetic uploads.
 
 pair4/evidence/execution-output.txt
 
-5
+5A - Original approach
 
 GitHub Copilot Chat
 
@@ -78,7 +78,7 @@ Rejected built-in hash and retained the general matching requirement.
 
 pair5/evidence/original-output.txt
 
-5
+5B - Corrected approach
 
 ChatGPT
 
