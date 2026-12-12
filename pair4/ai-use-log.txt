@@ -1,0 +1,17 @@
+# Pair 4 - AI Use Disclosure
+
+AI assistance was used to analyse the HTTP 413 upload error,
+identify the likely Nginx request-size restriction,
+and prepare a corrected configuration.
+
+The original AI diagnosis was reviewed and found
+to be unsupported by the available error message.
+
+The corrected solution retains the existing upload route
+and upstream destination.
+
+Patient-identifiable information and credentials
+were redacted from the stored prompt.
+
+Final configuration validation and live upload testing
+must be performed in the authorized environment.

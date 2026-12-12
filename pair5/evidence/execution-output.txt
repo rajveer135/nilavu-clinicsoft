@@ -1,0 +1,49 @@
+Pair 5 - Stable Patient Key Verification
+
+TEST 1: Original Python hash()
+
+Same fictional input used in two independent runs.
+
+Run 1:
+-4264406258758893135
+
+Run 2:
+-8215627870204995949
+
+Result:
+FAIL - Different values were produced.
+
+TEST 2: Corrected HMAC-SHA256
+
+Run 1:
+461eb7e7868bb125a032472e3aadf3e39049b76dbd9ac3715496c317737509ac
+
+Run 2:
+461eb7e7868bb125a032472e3aadf3e39049b76dbd9ac3715496c317737509ac
+
+Result:
+PASS - Identical keys were produced.
+
+TEST 3: Automated Unit Tests
+
+Command:
+python3 -m unittest discover -s pair5 -p 'test_*.py' -v
+
+Results:
+test_changed_input_different_key ... ok
+test_invalid_date_rejected ... ok
+test_missing_secret_rejected ... ok
+test_normalized_input_same_key ... ok
+test_same_input_same_key ... ok
+
+Ran 5 tests.
+OK
+
+CONCLUSION:
+The original hash() implementation was unsuitable
+for stable keys across independent Python processes.
+
+The corrected HMAC-SHA256 implementation passed
+all five automated tests.
+
+The same input and secret produce the same key.

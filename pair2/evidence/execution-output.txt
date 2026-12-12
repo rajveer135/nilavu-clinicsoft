@@ -1,0 +1,6 @@
+Empty DataFrame
+Columns: [visit_month, appointment_count]
+Index: []
+Export columns: ['visit_month', 'appointment_count']
+Export rows: 0
+Small groups suppressed: counts below 5

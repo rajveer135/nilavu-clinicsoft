@@ -1,0 +1,3 @@
+Day before birthday: 10
+On birthday: 10
+Day after birthday: 10

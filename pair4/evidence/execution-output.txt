@@ -1,0 +1,41 @@
+Pair 4 - Lab Report Upload Verification
+
+Environment:
+Docker Desktop
+Nginx: nginx:alpine
+Test port: 8088
+
+Configuration:
+client_max_body_size 10m;
+
+TEST 1: Nginx configuration validation
+
+Command:
+nginx -t
+
+Result:
+syntax is ok
+test is successful
+
+TEST 2: 3.4 MB synthetic upload
+
+Result:
+Upload request accepted
+HTTP Status: 200
+
+TEST 3: 11 MB synthetic upload
+
+Result:
+HTTP Status: 413
+
+CONCLUSION:
+Nginx accepted the 3.4 MB request and rejected
+the 11 MB request as expected.
+
+LIMITATIONS:
+Tests used synthetic payloads and a temporary Nginx
+endpoint. The original patient PDF and production
+Flask application were not tested.
+
+Production deployment and Flask upload-limit
+verification remain pending.

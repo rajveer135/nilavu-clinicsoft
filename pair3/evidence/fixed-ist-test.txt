@@ -1,0 +1,12 @@
+Clinic appointment: 2026-11-13 09:30 IST
+Appointment UTC: 2026-11-13T04:00:00.000Z
+Reminder UTC: 2026-11-13T02:00:00.000Z
+-------------------------
+Clinic appointment: 2026-11-14 09:30 IST
+Appointment UTC: 2026-11-14T04:00:00.000Z
+Reminder UTC: 2026-11-14T02:00:00.000Z
+-------------------------
+Clinic appointment: 2026-11-15 09:30 IST
+Appointment UTC: 2026-11-15T04:00:00.000Z
+Reminder UTC: 2026-11-15T02:00:00.000Z
+-------------------------

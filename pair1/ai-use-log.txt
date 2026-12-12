@@ -1,0 +1,19 @@
+# Pair 1 – AI Use Log
+
+## Task
+Calculate a patient's age in completed years on a specified date.
+
+## AI Assistance
+- Used AI to review the original age calculation.
+- Identified the limitation of dividing elapsed days by 365.
+- Used AI assistance to develop a calendar-based age calculation.
+- Reviewed the corrected code and boundary test cases.
+
+## Human Verification
+- Ran the original Python script.
+- Ran the corrected Python script.
+- Compared outputs for the day before, on, and after the birthday.
+- Saved both execution outputs in the evidence folder.
+
+## Disclosure
+AI assistance was used for code review, debugging and documentation. The scripts were executed locally and their outputs were checked before submission.

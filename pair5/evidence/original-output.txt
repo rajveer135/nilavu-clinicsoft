@@ -1,0 +1,18 @@
+Pair 5 - Original Python Hash Verification
+
+Input:
+Test Patient | 2000-01-01 | 9000000000
+
+First independent Python run:
+-4264406258758893135
+
+Second independent Python run:
+-8215627870204995949
+
+Result:
+The same input produced different hash values
+in separate Python processes.
+
+Conclusion:
+Python string hash() is not suitable for
+stable identifiers across independent runs.

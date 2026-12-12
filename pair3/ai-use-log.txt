@@ -1,0 +1,81 @@
+
+Pair 3: Appointment Reminder
+
+Original AI tool: Claude
+
+Original prompt:
+Node.js: send an SMS reminder 2 hours before each appointment.
+Date and time are stored as '2026-11-14' and '09:30',
+in clinic local time (IST).
+
+Original AI response:
+Used JavaScript Date parsing:
+new Date(`${appt.date}T${appt.time}`)
+
+The response incorrectly assumed JavaScript would automatically
+interpret the date and time as IST regardless of server timezone.
+
+Issue identified:
+The Docker container runs in UTC. JavaScript interprets
+the date-time string using the server's local timezone.
+
+Correction:
+Explicitly convert IST (UTC+05:30) to UTC before calculating
+the reminder time.
+
+Testing:
+1. Original code under UTC.
+2. Original code under Asia/Kolkata.
+3. Corrected code under UTC.
+4. Corrected code under Asia/Kolkata.
+5. Midnight boundary test.
+
+Expected appointment UTC: 2026-11-14T04:00:00.000Z
+Expected reminder UTC: 2026-11-14T02:00:00.000Z
+
+Result:
+Corrected implementation passed the recorded tests.
+
+Verification details:
+
+Original code under UTC:
+Appointment: 2026-11-14T09:30:00.000Z
+Reminder: 2026-11-14T07:30:00.000Z
+
+Original code under Asia/Kolkata:
+Appointment: 2026-11-14T04:00:00.000Z
+Reminder: 2026-11-14T02:00:00.000Z
+
+Corrected code under UTC:
+Appointment: 2026-11-14T04:00:00.000Z
+Reminder: 2026-11-14T02:00:00.000Z
+
+Corrected code under Asia/Kolkata:
+Appointment: 2026-11-14T04:00:00.000Z
+Reminder: 2026-11-14T02:00:00.000Z
+
+Midnight boundary test:
+Appointment: 2026-11-13T19:00:00.000Z
+Reminder: 2026-11-13T17:00:00.000Z
+
+Additional verification - Three-date testing
+
+The corrected code was tested with:
+13 November 2026
+14 November 2026
+15 November 2026
+
+Server timezone: UTC
+Result: All three dates produced the expected UTC timestamps.
+
+Server timezone: Asia/Kolkata
+Result: All three dates produced the same UTC timestamps.
+
+Evidence files:
+- fixed-utc-test.txt
+- fixed-ist-test.txt
+- boundary-test.txt
+
+Conclusion:
+The corrected implementation produced consistent results
+under both server timezone configurations.

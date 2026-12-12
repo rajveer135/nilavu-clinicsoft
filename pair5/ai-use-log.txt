@@ -1,0 +1,69 @@
+# Pair 5 - AI Use Log
+
+Date: 12 December 2026
+
+## Interaction 1
+
+Tool: GitHub Copilot Chat
+
+Exact original prompt:
+
+"Python: make a stable key from name + date of birth + phone
+so our nightly job can match duplicate registrations across runs."
+
+Output summary:
+Generated a Python function using built-in hash()
+and incorrectly claimed it was deterministic across
+every run and server.
+
+What was kept:
+The general requirement to generate a repeatable
+matching key from consistently normalized fields.
+
+What was rejected:
+The use of Python built-in hash() for permanent keys.
+The claim that it is deterministic across processes.
+
+Evidence:
+Two independent executions produced different values.
+
+## Interaction 2
+
+Tool: ChatGPT
+
+Prompt:
+Assistance requested to analyse the Pair 5 assignment,
+correct the implementation and verify the result.
+
+Output summary:
+Explained Python hash randomization and prepared
+an HMAC-SHA256 implementation with a secret.
+
+What was kept:
+HMAC-SHA256, consistent normalization,
+environment-based secret handling and automated tests.
+
+What was changed:
+The implementation and documentation were tested
+and reviewed using fictional data.
+
+Evidence:
+Two corrected executions produced identical keys.
+All five automated unit tests passed.
+
+## Privacy and Security Disclosure
+
+No real patient name, health information, phone number,
+date of birth, ABHA number or credential was used
+in the test implementation.
+
+Fictional test data was used throughout verification.
+
+HMAC keys are pseudonymous, not anonymous.
+The secret must remain protected.
+
+## Trust Assessment
+
+Based on this week's work, I would trust Copilot Chat
+least for claims about Python runtime behaviour
+without independent execution and documentation checks.

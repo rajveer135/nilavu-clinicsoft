@@ -1,0 +1,19 @@
+# Pair 2 – AI Use Log
+
+## Task
+Review patient-data anonymization before analytics sharing.
+
+## AI Assistance
+- Reviewed the original Pandas anonymization code.
+- Identified that DataFrame.anonymize() is not a standard Pandas method.
+- Reviewed risks associated with direct and indirect identifiers.
+- Developed a monthly aggregation and small-group suppression approach.
+
+## Human Verification
+- Inspected the supplied CSV.
+- Executed the corrected Python script.
+- Verified that the two-record group was suppressed.
+- Checked the exported CSV and execution output.
+
+## Disclosure
+AI assistance was used for code review, debugging and documentation. The corrected script was executed locally and its output was verified. The approach reduces disclosure risk but does not establish guaranteed anonymity.

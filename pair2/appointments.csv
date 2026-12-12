@@ -1,0 +1,3 @@
+appointment_id,patient_name,phone,dob,pin_code,doctor,visit_date,test_ordered
+101,Test Patient,9000000001,2000-01-10,682001,Dr Demo,2026-11-14,Blood Test
+102,Sample Patient,9000000002,1995-05-20,682002,Dr Example,2026-11-15,ECG

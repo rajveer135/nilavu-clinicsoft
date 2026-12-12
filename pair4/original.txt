@@ -1,0 +1,24 @@
+Pair 4: A failing lab-report upload
+
+Original prompt (sensitive information redacted):
+
+Lab report upload keeps failing for one patient, fix?
+
+Patient details: [REDACTED]
+Report details and test results: [REDACTED]
+File size: 3.4 MB
+AWS credentials: [REDACTED]
+Internal upload URL: [REDACTED]
+
+HTTP response:
+413 Request Entity Too Large (nginx)
+
+Nginx configuration:
+listen 8443 ssl;
+location /upload {
+    proxy_pass http://127.0.0.1:5000;
+}
+
+Original AI response:
+"The PDF is corrupted. Ask the lab to export it again
+from their analyser software and re-upload."
